@@ -1,0 +1,14 @@
+{
+  "name": "tiffintrack",
+  "version": "1.0.0",
+  "description": "Kerala-style home food delivery PWA – monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run start --prefix client\"",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
